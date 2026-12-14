@@ -1,0 +1,7 @@
+.env
+*.docx
+*.pdf
+*.xlsx
+*.csv
+__pycache__/
+*.py[cod]

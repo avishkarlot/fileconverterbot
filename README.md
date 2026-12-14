@@ -15,7 +15,19 @@ pip install -r requirements.txt
 ## Setup
 
 1. Obtain a Telegram Bot API token from [BotFather](https://core.telegram.org/bots#botfather).
-2. Replace the placeholder token in `main.py` with your actual Telegram Bot API token.
+2. Set the token in the environment before starting the bot:
+
+   ```sh
+   export TELEGRAM_BOT_API_TOKEN="your-token-here"
+   ```
+
+   On Windows PowerShell:
+
+   ```powershell
+   $env:TELEGRAM_BOT_API_TOKEN = "your-token-here"
+   ```
+
+   The bot exits with a clear error if the variable is missing. Never commit the token to the repository.
 
 ## Running the Bot
 

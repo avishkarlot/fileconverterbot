@@ -4,7 +4,12 @@ import os
 from pdf2docx import Converter
 import pandas as pd
 import openpyxl
-bot = telebot.TeleBot('YOUR_TELEGRAM_BOT_API_TOKEN')
+
+BOT_TOKEN = os.getenv('TELEGRAM_BOT_API_TOKEN')
+if not BOT_TOKEN:
+    raise RuntimeError('TELEGRAM_BOT_API_TOKEN must be set before starting the bot')
+
+bot = telebot.TeleBot(BOT_TOKEN)
 
 @bot.message_handler(commands=['start'])
 def say(message):
